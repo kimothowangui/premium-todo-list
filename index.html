@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>My Tasks</h1>
+            <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                <span class="material-icons-round">dark_mode</span>
+            </button>
+        </header>
+
+        <div class="input-group">
+            <input type="text" id="task-input" placeholder="What needs to be done?" autofocus>
+            <div class="input-actions">
+                <select id="priority-select" aria-label="Select Priority">
+                    <option value="low">Low Priority</option>
+                    <option value="medium">Medium Priority</option>
+                    <option value="high">High Priority</option>
+                </select>
+                <div class="date-input-wrapper">
+                    <label for="due-date-input" class="input-label">Due Date:</label>
+                    <input type="date" id="due-date-input" aria-label="Select Due Date">
+                </div>
+                <button id="add-btn">
+                    <span class="material-icons-round">add</span>
+                    Add
+                </button>
+            </div>
+        </div>
+
+        <ul id="task-list" class="task-list">
+            <!-- Tasks will be injected here -->
+        </ul>
+
+        <div class="empty-state" id="empty-state" style="display: none;">
+            <span class="material-icons-round" style="font-size: 48px; color: var(--text-secondary);">task_alt</span>
+            <p>No tasks yet. Add one above!</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

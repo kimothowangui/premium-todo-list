@@ -1,0 +1,15 @@
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies (if any in future)
+node_modules/
+package-lock.json
+yarn.lock
